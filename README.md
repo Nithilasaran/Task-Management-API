@@ -113,7 +113,8 @@ Multiple filters can be combined.
 
 ### Postman API Output
 
-<img width="685" height="212" alt="Screenshot 2026-12-14 142232" src="https://github.com/user-attachments/assets/f4a87a65-b2c8-40d4-9068-ac9395dfe6fa" />
+<img width="1258" height="981" alt="Screenshot 2026-12-14 142353" src="https://github.com/user-attachments/assets/c64ea424-92e8-4153-8ac6-41bac200ec7b" />
+
 
 
 ## Repository
