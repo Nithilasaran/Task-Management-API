@@ -103,13 +103,17 @@ Multiple filters can be combined.
 ## Screenshots
 
 ### API Home
-![API Home](![alt text](image.png))
+<img width="685" height="212" alt="Screenshot 2026-12-14 142232" src="https://github.com/user-attachments/assets/029de1d5-cc68-4065-b02f-6841fc88abc3" />
+
 
 ### Health Check
-![Health Check](![alt text](image-1.png))
+<img width="655" height="411" alt="Screenshot 2026-12-14 142130" src="https://github.com/user-attachments/assets/dfcab7c3-7927-4f33-8a83-a93b9b8037df" />
+
+
 
 ### Postman API Output
-![Postman Output](![alt text](image-2.png))
+
+<img width="685" height="212" alt="Screenshot 2026-12-14 142232" src="https://github.com/user-attachments/assets/f4a87a65-b2c8-40d4-9068-ac9395dfe6fa" />
 
 
 ## Repository
