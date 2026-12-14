@@ -62,7 +62,7 @@ npm install
 
 ```env
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=mongodb+srv://nithilasaran1601_db_user:NithilaSaran@cluster0.mmapcg4.mongodb.net/
 ```
 
 5. Start the development server:
@@ -98,7 +98,19 @@ Multiple filters can be combined.
 
 ## Deployment
 
-**Live API URL:** Add your Render URL after successful deployment.
+**Live API URL:** https://task-management-api-1-lu29.onrender.com
+
+## Screenshots
+
+### API Home
+![API Home](![alt text](image.png))
+
+### Health Check
+![Health Check](![alt text](image-1.png))
+
+### Postman API Output
+![Postman Output](![alt text](image-2.png))
+
 
 ## Repository
 
